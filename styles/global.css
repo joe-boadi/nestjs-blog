@@ -18,8 +18,12 @@ body {
 }
 
 a {
-  color: inherit;
+  color:#1515e3;
   text-decoration: none;
+  &:hover{
+    color: inherit;
+    text-decoration: underline;
+  }
 }
 
 * {
